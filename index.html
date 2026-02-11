@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Sunbeam Coffee | Soul of the Cape</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&amp;display=swap"
+        rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#137fec",
+                        "background-light": "#f6f7f8",
+                        "background-dark": "#101922",
+                        "mocha": "#4B3621",
+                        "amber-accent": "#D2B48C",
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.5rem",
+                        "lg": "1rem",
+                        "xl": "1.5rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+    <style>
+        .glass-nav {
+            background: rgba(16, 25, 34, 0.75);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .mocha-gradient {
+            background: linear-gradient(135deg, #4B3621 0%, #D2B48C 100%);
+        }
+
+        .hero-overlay {
+            background: linear-gradient(to bottom, rgba(16, 25, 34, 0.4) 0%, rgba(16, 25, 34, 1) 95%);
+        }
+    </style>
+    <style>
+        body {
+            min-height: max(884px, 100dvh);
+        }
+    </style>
+</head>
+
+<body class="bg-background-light dark:bg-background-dark font-display text-slate-900 dark:text-slate-100 antialiased">
+    <!-- Mobile Screen Wrapper -->
+    <div class="max-w-md mx-auto min-h-screen relative flex flex-col pb-24">
+        <!-- Header / Status Bar Area -->
+        <header class="absolute top-0 left-0 right-0 z-50 flex justify-between items-center p-6">
+            <div class="flex items-center gap-2">
+                <div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center">
+                    <span class="material-icons text-white text-sm">wb_sunny</span>
+                </div>
+                <span class="font-bold text-lg tracking-tight text-white">Sunbeam</span>
+            </div>
+            <button
+                class="w-10 h-10 rounded-full bg-white/10 backdrop-blur-md flex items-center justify-center text-white border border-white/20">
+                <span class="material-icons">shopping_bag</span>
+            </button>
+        </header>
+        <!-- Hero Section -->
+        <section class="relative h-[550px] w-full flex flex-col justify-end p-8 overflow-hidden">
+            <img alt="South African Coffee Plantation" class="absolute inset-0 w-full h-full object-cover"
+                data-alt="South African sunrise over coffee plantation"
+                src="https://lh3.googleusercontent.com/aida-public/AB6AXuDf-7BcpYpyPrp6D2ExZFixeFUd85WGKrrjgJYS1tvemR6dUumT3YMGNbud_XRuTJNnU_2Vxqs9ldvVyMMy6vLCpOozTVXTKxRtwts8-vqK0FZhoGOzWXfnXbTza_G-3FVb5s-VUEBRuSdQ9WKtZvkuK_qfObBIl-WCNE9blZukiujsiS48w6YBDPji9kQltB9HKtUoKNpt-hwgN-pKWQWs5IiZoITY_LJuXHHO1-PpEpScy7Mn1Zhsp4hFB62W0koRNx3W3Vx2OXk" />
+            <div class="absolute inset-0 hero-overlay"></div>
+            <div class="relative z-10 mb-6">
+                <span
+                    class="inline-block px-3 py-1 rounded-full bg-primary/20 text-primary text-[10px] font-bold uppercase tracking-widest mb-3 border border-primary/30">
+                    Est. 1984 • Cape Town
+                </span>
+                <h1 class="text-4xl md:text-5xl font-extrabold text-white leading-[1.1] mb-6 tracking-tight">
+                    Waking up to the <br />
+                    <span class="text-amber-accent">Soul of the Cape</span>
+                </h1>
+                <a href="pick.html"
+                    class="mocha-gradient px-8 py-4 rounded-full text-white font-bold text-lg shadow-xl shadow-mocha/40 flex items-center gap-2 hover:scale-105 transition-transform active:scale-95 inline-flex w-fit">
+                    Discover the Roast
+                    <span class="material-icons text-lg">arrow_forward</span>
+                </a>
+            </div>
+        </section>
+        <!-- Featured Roasts Section -->
+        <section class="px-6 py-8">
+            <div class="flex justify-between items-end mb-6">
+                <div>
+                    <h2 class="text-sm font-bold text-primary tracking-widest uppercase mb-1">Our Collection</h2>
+                    <p class="text-2xl font-bold text-white">Featured Roasts</p>
+                </div>
+                <a class="text-sm text-slate-400 font-medium" href="pick.html">View All</a>
+            </div>
+            <div class="space-y-4">
+                <!-- Durban Dark -->
+                <div
+                    class="relative group overflow-hidden rounded-xl bg-white/5 border border-white/10 p-4 backdrop-blur-md flex items-center gap-4 hover:border-primary/50 transition-colors">
+                    <div class="relative w-24 h-24 rounded-lg overflow-hidden bg-background-dark/50">
+                        <img alt="Durban Dark Coffee Bag" class="w-full h-full object-cover p-2"
+                            data-alt="Durban Dark roast coffee beans bag"
+                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuBJbQTQqirbBP44vNgW9nxTgCSO8T5NBHT5oRkIdOWiHKWilIlhvzPn8Hp1UNVMtXTJkD5pKvPS_i-inuRz9BVjPHK3G089NV-cESl70fLX3WTRjjO6p5b_KszJ170TOxCCPivAojrzEmgMtUe0glJwj5YkAfsFNuH_ynEDFdS__Kk5aWd0iMqyXANMCk1szs6faLuBbH6IR4jYLDZkCQoQCIGEXETNxsjyWsZJiEBKPwByul3mdD7lmIzT_KWwZnV7yPiOJa3lTa8" />
+                    </div>
+                    <div class="flex-1">
+                        <div class="flex justify-between items-start">
+                            <h3 class="font-bold text-lg text-white">Durban Dark</h3>
+                            <span class="text-primary font-bold">R 245</span>
+                        </div>
+                        <p class="text-slate-400 text-xs mt-1 mb-3">Intense, bold, with hints of dark chocolate and
+                            smoke.</p>
+                        <div class="flex items-center gap-3">
+                            <span class="flex items-center text-[10px] text-amber-accent">
+                                <span class="material-icons text-xs mr-1">star</span> 4.9
+                            </span>
+                            <span class="text-[10px] text-slate-500">• 500g</span>
+                        </div>
+                    </div>
+                    <button
+                        class="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center text-white hover:bg-primary transition-colors">
+                        <span class="material-icons text-sm">add</span>
+                    </button>
+                </div>
+                <!-- Pretoria Peak -->
+                <div
+                    class="relative group overflow-hidden rounded-xl bg-white/5 border border-white/10 p-4 backdrop-blur-md flex items-center gap-4 hover:border-primary/50 transition-colors">
+                    <div class="relative w-24 h-24 rounded-lg overflow-hidden bg-background-dark/50">
+                        <img alt="Pretoria Peak Coffee Bag" class="w-full h-full object-cover p-2"
+                            data-alt="Pretoria Peak balanced roast coffee bag"
+                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuALTAFQNZeTxV6mX6AjsnCEFivFAt0G9mRiWlwaKXPmiQh7xLWlodsWJRobjukbCZsbtVdsDPaXgvlUL5fk0nA_Te4xcacottac0yn48XJMUF9CYdwa1ni2Fh_aFKzjdECBHlKXT7ifJv9_aXGmaNLwqLNDmDZ3ZqLLHEOOT_ywJqECm5nLGmj5snkux9g5H0cdSaO5YjpIvuQCteQR4t15xjN9eI5EwLKToVCfF48-4e5zDf5LTr_3bS7u_PHKkhk0ado7kpZ3nFY" />
+                    </div>
+                    <div class="flex-1">
+                        <div class="flex justify-between items-start">
+                            <h3 class="font-bold text-lg text-white">Pretoria Peak</h3>
+                            <span class="text-primary font-bold">R 220</span>
+                        </div>
+                        <p class="text-slate-400 text-xs mt-1 mb-3">Balanced high-altitude beans with citrus notes.</p>
+                        <div class="flex items-center gap-3">
+                            <span class="flex items-center text-[10px] text-amber-accent">
+                                <span class="material-icons text-xs mr-1">star</span> 4.8
+                            </span>
+                            <span class="text-[10px] text-slate-500">• 500g</span>
+                        </div>
+                    </div>
+                    <button
+                        class="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center text-white hover:bg-primary transition-colors">
+                        <span class="material-icons text-sm">add</span>
+                    </button>
+                </div>
+                <!-- Knysna Kraft -->
+                <div
+                    class="relative group overflow-hidden rounded-xl bg-white/5 border border-white/10 p-4 backdrop-blur-md flex items-center gap-4 hover:border-primary/50 transition-colors">
+                    <div class="relative w-24 h-24 rounded-lg overflow-hidden bg-background-dark/50">
+                        <img alt="Knysna Kraft Coffee Bag" class="w-full h-full object-cover p-2"
+                            data-alt="Knysna Kraft artisanal smooth roast bag"
+                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuDvaoNUlcZkgiGH6v7GibJkknnTChP0npSIXJmtGovLgdUkC3pVYhp47GOgx-R2ccCYtYi_ls9ZNr3AiYWcCB7Qgj6lT7gB6MDPdp7SsYJRL7gvyS9jrzdoLwcP4E-0WMnKUYt4KxZVHLd3GFcxYWVsPNecOYK6CTJBvFmqSstQLTX6fF2lm7VVMAryo9lHlAZHvodXG1kN7mHufLEmrOoK0pemAaqX5PXCJXjp1IObNylm4tADsShqs6zIZ2eMnkY5wL7zTgogSCA" />
+                    </div>
+                    <div class="flex-1">
+                        <div class="flex justify-between items-start">
+                            <h3 class="font-bold text-lg text-white">Knysna Kraft</h3>
+                            <span class="text-primary font-bold">R 265</span>
+                        </div>
+                        <p class="text-slate-400 text-xs mt-1 mb-3">Artisanal, smooth profile with honey undertones.</p>
+                        <div class="flex items-center gap-3">
+                            <span class="flex items-center text-[10px] text-amber-accent">
+                                <span class="material-icons text-xs mr-1">star</span> 5.0
+                            </span>
+                            <span class="text-[10px] text-slate-500">• 500g</span>
+                        </div>
+                    </div>
+                    <button
+                        class="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center text-white hover:bg-primary transition-colors">
+                        <span class="material-icons text-sm">add</span>
+                    </button>
+                </div>
+            </div>
+        </section>
+        <!-- Subscription Promo -->
+        <section class="px-6 py-4">
+            <div
+                class="rounded-2xl p-6 bg-gradient-to-br from-primary/20 to-transparent border border-primary/20 relative overflow-hidden">
+                <div class="relative z-10">
+                    <h4 class="text-lg font-bold text-white mb-1">Roast Subscription</h4>
+                    <p class="text-slate-400 text-sm mb-4">Never run out of the Cape's best coffee. Save 15% on monthly
+                        orders.</p>
+                    <button class="bg-primary text-white text-sm font-bold px-5 py-2 rounded-lg">Subscribe Now</button>
+                </div>
+                <div class="absolute -right-4 -bottom-4 opacity-10">
+                    <span class="material-icons text-8xl">local_cafe</span>
+                </div>
+            </div>
+        </section>
+        <!-- Bottom Tab Bar -->
+        <nav
+            class="fixed bottom-0 left-0 right-0 glass-nav h-20 px-10 flex items-center justify-between z-[100] max-w-md mx-auto">
+            <a href="index.html" class="flex flex-col items-center gap-1 text-primary">
+                <span class="material-icons">home</span>
+                <span class="text-[10px] font-bold">Home</span>
+            </a>
+            <a href="pick.html"
+                class="flex flex-col items-center gap-1 text-slate-500 hover:text-white transition-colors">
+                <span class="material-icons">explore</span>
+                <span class="text-[10px] font-bold">Explore</span>
+            </a>
+            <button class="flex flex-col items-center gap-1 text-slate-500 hover:text-white transition-colors">
+                <span class="material-icons">receipt_long</span>
+                <span class="text-[10px] font-bold">Orders</span>
+            </button>
+            <button class="flex flex-col items-center gap-1 text-slate-500 hover:text-white transition-colors">
+                <span class="material-icons">person_outline</span>
+                <span class="text-[10px] font-bold">Profile</span>
+            </button>
+            <!-- iOS Home Indicator Spacing -->
+            <div class="absolute bottom-1.5 left-1/2 -translate-x-1/2 w-32 h-1 bg-white/20 rounded-full"></div>
+        </nav>
+    </div>
+</body>
+
+</html>
