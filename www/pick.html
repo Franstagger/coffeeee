@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Pick Your Roast | Sunbeam Coffee</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&amp;display=swap"
+        rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet" />
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#137fec",
+                        "background-dark": "#101922",
+                        "mocha": "#4B3621",
+                        "amber-accent": "#D2B48C",
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "xl": "1.5rem",
+                    },
+                },
+            },
+        }
+    </script>
+    <style>
+        .glass-nav {
+            background: rgba(16, 25, 34, 0.75);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .mocha-gradient {
+            background: linear-gradient(135deg, #4B3621 0%, #D2B48C 100%);
+        }
+    </style>
+</head>
+
+<body class="bg-background-dark font-display text-slate-100 antialiased">
+    <div class="max-w-md mx-auto min-h-screen relative flex flex-col pb-24">
+        <!-- Header -->
+        <header class="sticky top-0 z-50 bg-background-dark/80 backdrop-blur-md border-b border-white/10">
+            <div class="flex items-center justify-between p-6">
+                <a href="index.html"
+                    class="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center text-white">
+                    <span class="material-icons">arrow_back</span>
+                </a>
+                <div class="flex items-center gap-2">
+                    <div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center">
+                        <span class="material-icons text-white text-sm">wb_sunny</span>
+                    </div>
+                    <span class="font-bold text-lg">Sunbeam</span>
+                </div>
+                <button class="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center text-white">
+                    <span class="material-icons">shopping_bag</span>
+                </button>
+            </div>
+        </header>
+
+        <!-- Main Content -->
+        <main class="flex-1 px-6 py-8">
+            <div class="mb-8">
+                <h1 class="text-3xl font-extrabold text-white mb-2">Pick Your Roast</h1>
+                <p class="text-slate-400">Select your beans, grind size, and quantity</p>
+            </div>
+
+            <!-- Step 1: Choose Your Roast -->
+            <section class="mb-8">
+                <h2 class="text-lg font-bold text-white mb-4">1. Choose Your Roast</h2>
+                <div class="space-y-3">
+                    <label
+                        class="relative flex items-center p-4 rounded-xl bg-white/5 border-2 border-primary cursor-pointer hover:bg-white/10 transition-colors">
+                        <input type="radio" name="roast" value="durban" checked class="sr-only peer" />
+                        <div class="flex-1 flex items-center gap-4">
+                            <div class="w-16 h-16 rounded-lg bg-background-dark/50 overflow-hidden">
+                                <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuBJbQTQqirbBP44vNgW9nxTgCSO8T5NBHT5oRkIdOWiHKWilIlhvzPn8Hp1UNVMtXTJkD5pKvPS_i-inuRz9BVjPHK3G089NV-cESl70fLX3WTRjjO6p5b_KszJ170TOxCCPivAojrzEmgMtUe0glJwj5YkAfsFNuH_ynEDFdS__Kk5aWd0iMqyXANMCk1szs6faLuBbH6IR4jYLDZkCQoQCIGEXETNxsjyWsZJiEBKPwByul3mdD7lmIzT_KWwZnV7yPiOJa3lTa8"
+                                    alt="Durban Dark" class="w-full h-full object-cover" />
+                            </div>
+                            <div class="flex-1">
+                                <h3 class="font-bold text-white">Durban Dark</h3>
+                                <p class="text-xs text-slate-400">Intense & Bold</p>
+                            </div>
+                            <span class="text-primary font-bold">R 245</span>
+                        </div>
+                        <div
+                            class="absolute right-4 top-1/2 -translate-y-1/2 w-5 h-5 rounded-full border-2 border-primary flex items-center justify-center">
+                            <div class="w-3 h-3 rounded-full bg-primary"></div>
+                        </div>
+                    </label>
+
+                    <label
+                        class="relative flex items-center p-4 rounded-xl bg-white/5 border-2 border-white/10 cursor-pointer hover:bg-white/10 transition-colors peer-checked:border-primary">
+                        <input type="radio" name="roast" value="pretoria" class="sr-only peer" />
+                        <div class="flex-1 flex items-center gap-4">
+                            <div class="w-16 h-16 rounded-lg bg-background-dark/50 overflow-hidden">
+                                <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuALTAFQNZeTxV6mX6AjsnCEFivFAt0G9mRiWlwaKXPmiQh7xLWlodsWJRobjukbCZsbtVdsDPaXgvlUL5fk0nA_Te4xcacottac0yn48XJMUF9CYdwa1ni2Fh_aFKzjdECBHlKXT7ifJv9_aXGmaNLwqLNDmDZ3ZqLLHEOOT_ywJqECm5nLGmj5snkux9g5H0cdSaO5YjpIvuQCteQR4t15xjN9eI5EwLKToVCfF48-4e5zDf5LTr_3bS7u_PHKkhk0ado7kpZ3nFY"
+                                    alt="Pretoria Peak" class="w-full h-full object-cover" />
+                            </div>
+                            <div class="flex-1">
+                                <h3 class="font-bold text-white">Pretoria Peak</h3>
+                                <p class="text-xs text-slate-400">Balanced & Citrus</p>
+                            </div>
+                            <span class="text-primary font-bold">R 220</span>
+                        </div>
+                    </label>
+
+                    <label
+                        class="relative flex items-center p-4 rounded-xl bg-white/5 border-2 border-white/10 cursor-pointer hover:bg-white/10 transition-colors">
+                        <input type="radio" name="roast" value="knysna" class="sr-only peer" />
+                        <div class="flex-1 flex items-center gap-4">
+                            <div class="w-16 h-16 rounded-lg bg-background-dark/50 overflow-hidden">
+                                <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuDvaoNUlcZkgiGH6v7GibJkknnTChP0npSIXJmtGovLgdUkC3pVYhp47GOgx-R2ccCYtYi_ls9ZNr3AiYWcCB7Qgj6lT7gB6MDPdp7SsYJRL7gvyS9jrzdoLwcP4E-0WMnKUYt4KxZVHLd3GFcxYWVsPNecOYK6CTJBvFmqSstQLTX6fF2lm7VVMAryo9lHlAZHvodXG1kN7mHufLEmrOoK0pemAaqX5PXCJXjp1IObNylm4tADsShqs6zIZ2eMnkY5wL7zTgogSCA"
+                                    alt="Knysna Kraft" class="w-full h-full object-cover" />
+                            </div>
+                            <div class="flex-1">
+                                <h3 class="font-bold text-white">Knysna Kraft</h3>
+                                <p class="text-xs text-slate-400">Smooth & Honey</p>
+                            </div>
+                            <span class="text-primary font-bold">R 265</span>
+                        </div>
+                    </label>
+                </div>
+            </section>
+
+            <!-- Step 2: Grind Size -->
+            <section class="mb-8">
+                <h2 class="text-lg font-bold text-white mb-4">2. Grind Size</h2>
+                <div class="grid grid-cols-3 gap-3">
+                    <label class="relative cursor-pointer">
+                        <input type="radio" name="grind" value="whole" checked class="sr-only peer" />
+                        <div
+                            class="p-4 rounded-xl bg-white/5 border-2 border-primary text-center peer-checked:border-primary peer-checked:bg-primary/10 hover:bg-white/10 transition-colors">
+                            <span class="material-icons text-2xl mb-1">grain</span>
+                            <p class="text-xs font-bold">Whole Bean</p>
+                        </div>
+                    </label>
+                    <label class="relative cursor-pointer">
+                        <input type="radio" name="grind" value="medium" class="sr-only peer" />
+                        <div
+                            class="p-4 rounded-xl bg-white/5 border-2 border-white/10 text-center peer-checked:border-primary peer-checked:bg-primary/10 hover:bg-white/10 transition-colors">
+                            <span class="material-icons text-2xl mb-1">blur_on</span>
+                            <p class="text-xs font-bold">Medium</p>
+                        </div>
+                    </label>
+                    <label class="relative cursor-pointer">
+                        <input type="radio" name="grind" value="fine" class="sr-only peer" />
+                        <div
+                            class="p-4 rounded-xl bg-white/5 border-2 border-white/10 text-center peer-checked:border-primary peer-checked:bg-primary/10 hover:bg-white/10 transition-colors">
+                            <span class="material-icons text-2xl mb-1">scatter_plot</span>
+                            <p class="text-xs font-bold">Fine</p>
+                        </div>
+                    </label>
+                </div>
+            </section>
+
+            <!-- Step 3: Quantity -->
+            <section class="mb-8">
+                <h2 class="text-lg font-bold text-white mb-4">3. Quantity</h2>
+                <div class="flex items-center justify-between p-6 rounded-xl bg-white/5 border border-white/10">
+                    <button
+                        class="w-12 h-12 rounded-full bg-white/10 flex items-center justify-center text-white hover:bg-primary transition-colors">
+                        <span class="material-icons">remove</span>
+                    </button>
+                    <div class="text-center">
+                        <p class="text-3xl font-bold text-white">1</p>
+                        <p class="text-xs text-slate-400">500g bag</p>
+                    </div>
+                    <button
+                        class="w-12 h-12 rounded-full bg-white/10 flex items-center justify-center text-white hover:bg-primary transition-colors">
+                        <span class="material-icons">add</span>
+                    </button>
+                </div>
+            </section>
+
+            <!-- Total & CTA -->
+            <div class="sticky bottom-24 bg-background-dark/95 backdrop-blur-md p-6 rounded-2xl border border-white/10">
+                <div class="flex justify-between items-center mb-4">
+                    <span class="text-slate-400">Total</span>
+                    <span class="text-2xl font-bold text-white">R 245</span>
+                </div>
+                <a href="checkout.html"
+                    class="mocha-gradient w-full px-8 py-4 rounded-full text-white font-bold text-lg shadow-xl flex items-center justify-center gap-2 hover:scale-105 transition-transform active:scale-95">
+                    Proceed to Checkout
+                    <span class="material-icons">arrow_forward</span>
+                </a>
+            </div>
+        </main>
+
+        <!-- Bottom Tab Bar -->
+        <nav
+            class="fixed bottom-0 left-0 right-0 glass-nav h-20 px-10 flex items-center justify-between z-[100] max-w-md mx-auto">
+            <a href="index.html"
+                class="flex flex-col items-center gap-1 text-slate-500 hover:text-white transition-colors">
+                <span class="material-icons">home</span>
+                <span class="text-[10px] font-bold">Home</span>
+            </a>
+            <a href="pick.html" class="flex flex-col items-center gap-1 text-primary">
+                <span class="material-icons">explore</span>
+                <span class="text-[10px] font-bold">Explore</span>
+            </a>
+            <button class="flex flex-col items-center gap-1 text-slate-500 hover:text-white transition-colors">
+                <span class="material-icons">receipt_long</span>
+                <span class="text-[10px] font-bold">Orders</span>
+            </button>
+            <button class="flex flex-col items-center gap-1 text-slate-500 hover:text-white transition-colors">
+                <span class="material-icons">person_outline</span>
+                <span class="text-[10px] font-bold">Profile</span>
+            </button>
+            <div class="absolute bottom-1.5 left-1/2 -translate-x-1/2 w-32 h-1 bg-white/20 rounded-full"></div>
+        </nav>
+    </div>
+</body>
+
+</html>

@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Checkout | Sunbeam Coffee</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&amp;display=swap"
+        rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet" />
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#137fec",
+                        "background-dark": "#101922",
+                        "mocha": "#4B3621",
+                        "amber-accent": "#D2B48C",
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "sans-serif"]
+                    },
+                },
+            },
+        }
+    </script>
+    <style>
+        .glass-nav {
+            background: rgba(16, 25, 34, 0.75);
+            backdrop-filter: blur(12px);
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .mocha-gradient {
+            background: linear-gradient(135deg, #4B3621 0%, #D2B48C 100%);
+        }
+    </style>
+</head>
+
+<body class="bg-background-dark font-display text-slate-100 antialiased">
+    <div class="max-w-md mx-auto min-h-screen relative flex flex-col pb-24">
+        <!-- Header -->
+        <header class="sticky top-0 z-50 bg-background-dark/80 backdrop-blur-md border-b border-white/10">
+            <div class="flex items-center justify-between p-6">
+                <a href="pick.html"
+                    class="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center text-white">
+                    <span class="material-icons">arrow_back</span>
+                </a>
+                <h1 class="text-lg font-bold">Checkout</h1>
+                <div class="w-10"></div>
+            </div>
+        </header>
+
+        <!-- Main Content -->
+        <main class="flex-1 px-6 py-8">
+            <!-- Order Summary -->
+            <section class="mb-8">
+                <h2 class="text-lg font-bold text-white mb-4">Order Summary</h2>
+                <div class="rounded-xl bg-white/5 border border-white/10 p-4">
+                    <div class="flex items-center gap-4 mb-4 pb-4 border-b border-white/10">
+                        <div class="w-16 h-16 rounded-lg bg-background-dark/50 overflow-hidden">
+                            <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuBJbQTQqirbBP44vNgW9nxTgCSO8T5NBHT5oRkIdOWiHKWilIlhvzPn8Hp1UNVMtXTJkD5pKvPS_i-inuRz9BVjPHK3G089NV-cESl70fLX3WTRjjO6p5b_KszJ170TOxCCPivAojrzEmgMtUe0glJwj5YkAfsFNuH_ynEDFdS__Kk5aWd0iMqyXANMCk1szs6faLuBbH6IR4jYLDZkCQoQCIGEXETNxsjyWsZJiEBKPwByul3mdD7lmIzT_KWwZnV7yPiOJa3lTa8"
+                                alt="Durban Dark" class="w-full h-full object-cover" />
+                        </div>
+                        <div class="flex-1">
+                            <h3 class="font-bold text-white">Durban Dark</h3>
+                            <p class="text-xs text-slate-400">Whole Bean • 500g • Qty: 1</p>
+                        </div>
+                        <span class="text-primary font-bold">R 245</span>
+                    </div>
+                    <div class="space-y-2 text-sm">
+                        <div class="flex justify-between">
+                            <span class="text-slate-400">Subtotal</span>
+                            <span class="text-white">R 245</span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span class="text-slate-400">Delivery</span>
+                            <span class="text-white">R 50</span>
+                        </div>
+                        <div class="flex justify-between pt-2 border-t border-white/10">
+                            <span class="font-bold text-white">Total</span>
+                            <span class="font-bold text-white text-lg">R 295</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Delivery Address -->
+            <section class="mb-8">
+                <h2 class="text-lg font-bold text-white mb-4">Delivery Address</h2>
+                <div class="rounded-xl bg-white/5 border border-white/10 p-4">
+                    <div class="flex items-start gap-3">
+                        <span class="material-icons text-primary mt-1">location_on</span>
+                        <div class="flex-1">
+                            <p class="font-bold text-white">Home</p>
+                            <p class="text-sm text-slate-400">123 Long Street<br />Cape Town, 8001<br />Western Cape</p>
+                        </div>
+                        <button class="text-primary text-sm font-bold">Change</button>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Payment Method -->
+            <section class="mb-8">
+                <h2 class="text-lg font-bold text-white mb-4">Payment Method</h2>
+                <div class="space-y-3">
+                    <label
+                        class="relative flex items-center p-4 rounded-xl bg-white/5 border-2 border-primary cursor-pointer">
+                        <input type="radio" name="payment" value="card" checked class="sr-only peer" />
+                        <div class="flex-1 flex items-center gap-3">
+                            <span class="material-icons text-primary">credit_card</span>
+                            <div>
+                                <p class="font-bold text-white">Credit Card</p>
+                                <p class="text-xs text-slate-400">•••• 4242</p>
+                            </div>
+                        </div>
+                        <div class="w-5 h-5 rounded-full border-2 border-primary flex items-center justify-center">
+                            <div class="w-3 h-3 rounded-full bg-primary"></div>
+                        </div>
+                    </label>
+
+                    <label
+                        class="relative flex items-center p-4 rounded-xl bg-white/5 border-2 border-white/10 cursor-pointer">
+                        <input type="radio" name="payment" value="paypal" class="sr-only peer" />
+                        <div class="flex-1 flex items-center gap-3">
+                            <span class="material-icons text-slate-400">account_balance_wallet</span>
+                            <div>
+                                <p class="font-bold text-white">PayPal</p>
+                                <p class="text-xs text-slate-400">user@example.com</p>
+                            </div>
+                        </div>
+                    </label>
+                </div>
+            </section>
+
+            <!-- Place Order Button -->
+            <div class="sticky bottom-24">
+                <button
+                    class="mocha-gradient w-full px-8 py-4 rounded-full text-white font-bold text-lg shadow-xl flex items-center justify-center gap-2 hover:scale-105 transition-transform active:scale-95">
+                    <span class="material-icons">lock</span>
+                    Place Order - R 295
+                </button>
+                <p class="text-center text-xs text-slate-500 mt-3">
+                    <span class="material-icons text-xs align-middle">verified_user</span>
+                    Secure payment powered by Stripe
+                </p>
+            </div>
+        </main>
+
+        <!-- Bottom Tab Bar -->
+        <nav
+            class="fixed bottom-0 left-0 right-0 glass-nav h-20 px-10 flex items-center justify-between z-[100] max-w-md mx-auto">
+            <a href="index.html"
+                class="flex flex-col items-center gap-1 text-slate-500 hover:text-white transition-colors">
+                <span class="material-icons">home</span>
+                <span class="text-[10px] font-bold">Home</span>
+            </a>
+            <a href="pick.html"
+                class="flex flex-col items-center gap-1 text-slate-500 hover:text-white transition-colors">
+                <span class="material-icons">explore</span>
+                <span class="text-[10px] font-bold">Explore</span>
+            </a>
+            <button class="flex flex-col items-center gap-1 text-primary">
+                <span class="material-icons">receipt_long</span>
+                <span class="text-[10px] font-bold">Orders</span>
+            </button>
+            <button class="flex flex-col items-center gap-1 text-slate-500 hover:text-white transition-colors">
+                <span class="material-icons">person_outline</span>
+                <span class="text-[10px] font-bold">Profile</span>
+            </button>
+            <div class="absolute bottom-1.5 left-1/2 -translate-x-1/2 w-32 h-1 bg-white/20 rounded-full"></div>
+        </nav>
+    </div>
+</body>
+
+</html>

@@ -1,0 +1,8 @@
+{
+  "appId": "com.sunbeam.coffee",
+  "appName": "Sunbeam Coffee",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  }
+}

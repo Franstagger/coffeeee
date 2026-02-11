@@ -1,0 +1,17 @@
+{
+  "name": "sunbeam-coffee-app",
+  "version": "1.0.0",
+  "description": "A premium mobile-first e-commerce experience for South African Sunbeam Coffee, built with the Glider Premium design system.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@capacitor/cli": "^5.7.8",
+    "@capacitor/core": "^5.7.8",
+    "@capacitor/ios": "^5.7.8"
+  }
+}
